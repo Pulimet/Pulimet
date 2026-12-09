@@ -27,7 +27,7 @@ More projects and tools are on my [website](https://www.alexandroid.net).
 
 <a href="https://github.com/Pulimet">
   <img
-    src="https://github-stats-extended.vercel.app/api?username=Pulimet&show_icons=true&hide_title=true&hide_rank=true&include_all_commits=true&hide_border=true"
+    src="https://github-stats-extended.vercel.app/api?username=Pulimet&show_icons=true&hide_title=true&hide_rank=true&include_all_commits=true&hide_border=true&hide=contribs"
     alt="Alexey's GitHub statistics"
   />
 </a>
