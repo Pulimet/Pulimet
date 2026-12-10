@@ -15,7 +15,7 @@
 
 ## Projects
 
-- [**ADBugger**](https://github.com/Pulimet/ADBugger) - Cross-platform desktop toolkit for debugging and QA on Android devices and emulators, built with Kotlin and Compose Multiplatform: logcat, performance charts, file browser, macros, screen mirroring and multi-device control.
+- [**ADBugger**](https://github.com/Pulimet/ADBugger) - Cross-platform desktop toolkit for debugging and QA on Android devices and emulators, now also iOS simulators and iPhones on macOS. Built with Kotlin and Compose Multiplatform: logcat, performance charts, file browser, macros, screen mirroring, device controls, command palette and multi-device control. [Docs](https://pulimet.github.io/ADBugger/)
 - [**MyLogLibrary**](https://github.com/Pulimet/MyLogLibrary) - Tiny Kotlin logger for Android that prints time, thread, class and method in aligned Logcat columns. Off by default, lazy messages, no dependencies.
 - [**TerminalFlow**](https://github.com/Pulimet/TerminalFlow) - Save, organize and run shell commands and multi-step flows from a `.terminal` folder. Extension for VS Code and plugin for IntelliJ IDEA.
 - [**TimeLineDraw**](https://github.com/Pulimet/TimeLineDraw) - A visual timeline editor for mapping flows and events. Drag, resize, snap, search, undo, and export timelines as PNG, SVG, or JSON.
